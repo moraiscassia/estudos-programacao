@@ -4,7 +4,12 @@ Em junho de 2021, um dos meus exercícios no IFSul era contar de 1 a 10 usando `
 
 As datas indicam quando estudei cada assunto. Os commits registram a recuperação e a organização dos arquivos.
 
-## Por onde começar
+## Pastas por ano
+
+[2021 · IFSul](2021-ifsul) · [2023 · Web](2023-programacao-web) · [2024 · JavaScript](2024-javascript) · [2024–2025 · Python](2024-2025-python) · [2025 · TSI](2025-tsi)
+
+<details>
+<summary>Ver dez exemplos e o que observar em cada um</summary>
 
 | Época | Experimento | O que observar |
 | --- | --- | --- |
@@ -19,6 +24,8 @@ As datas indicam quando estudei cada assunto. Os commits registram a recuperaç�
 | 2025 · TSI | [Site de consultório](2025-tsi/site-consultorio/Index/index.html) e [VivaBem](https://moraiscassia.github.io/vivabem/) | Da navegação entre páginas à validação de formulários com JavaScript. |
 | 2025 · Banco de dados | [Modelo conceitual e normalização](2025-tsi/banco-de-dados) | Da representação de pedidos no brModelo à separação de dados em tabelas. |
 
+</details>
+
 ## Como executar
 
 - **Portugol** — abra os arquivos `.alg` no VisuAlg. Os [21 algoritmos](2021-ifsul/logica) mantêm a numeração das três listas recuperadas.
@@ -31,8 +38,11 @@ gcc -std=c11 2021-ifsul/linguagem-c/lista-02/ex09.c -o media -lm
 ./media
 ~~~
 
-## Sobre os originais
+<details>
+<summary>Sobre os originais e os arquivos ausentes</summary>
 
 Recuperei o Portugol e o C de trabalhos do técnico em Informática. Retirei os cabeçalhos escolares e recompus linhas quebradas na extração. Mantive as soluções de estudo, inclusive as tentativas intermediárias.
 
 O [exercício de site do IFSul](2025-tsi/site-ifsul/index.html) reúne uma página encontrada em um arquivo de 2023 e uma versão ampliada salva em 2025. Algumas páginas repetem conteúdo. O [exercício de vídeo](2025-tsi/html/exercicio10.html) referencia dois arquivos de exemplo que não estavam nas pastas recuperadas. Os formulários dos sites são protótipos de aula.
+
+</details>
