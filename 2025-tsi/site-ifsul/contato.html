@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contato - Site do IFSUL</title>
+  <link href="css/layout.css" rel="stylesheet">
+</head>
+<body id="bd-contato">
+
+<div id="site">
+  <header id="cabecalho" class="grupo">
+    <a href="index.html" id="logo">
+      <img src="imagens/logo-ifsul.jpg" alt="Logomarca do IFSUL">
+    </a>
+    <nav id="menu-principal">
+      <ul class="grupo">
+        <li><a href="missao.html">Missão</a></li>
+        <li><a href="campus.html">Campus</a></li>
+        <li><a href="cursos.html">Cursos</a></li>
+        <li><a class="ativo" href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="foto-principal"></div>
+
+  <main id="conteudo" class="grupo">
+    <section id="conteudo-principal">
+      <h1>Fale Conosco</h1>
+      <form action="#" method="post">
+        <p>
+          <label for="nome">Nome:</label><br>
+          <input type="text" id="nome" name="nome" required style="width: 100%;">
+        </p>
+        <p>
+          <label for="email">E-mail:</label><br>
+          <input type="email" id="email" name="email" required style="width: 100%;">
+        </p>
+        <p>
+          <label for="mensagem">Mensagem:</label><br>
+          <textarea id="mensagem" name="mensagem" required rows="5" style="width: 100%;"></textarea>
+        </p>
+        <p>
+          <button type="submit">Enviar</button>
+        </p>
+      </form>
+    </section>
+    <aside id="conteudo-secundario">
+      <h1>Contato Direto</h1>
+      <p>Utilize o formulário ao lado para enviar dúvidas, sugestões ou mensagens à equipe do IFSUL.</p>
+    </aside>
+  </main>
+
+  <footer id="rodape">
+    <p id="telefone-email">contato@ifsul.edu.br<br><span class="ddd">53</span> 3026.6050</p>
+    <p id="endereco">Rua Gonçalves Chaves, 3218<br>CEP 96015-560<br>Pelotas - RS</p>
+    <small id="copyright">&copy; IFSUL - Instituto Federal Sul-rio-grandense.</small>
+  </footer>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercício 02</title>
+</head>
+<body>
+    <script>
+        //2)Crie a função toFatorial(), que peça para digitar um número e devolva o Fatorial deste, no console.log.
+        function toFatorial() {
+            var valor = Number(prompt("Digite o valor:"));
+            var fatorial = 1;
+            for (var i=1; i<=valor; i++) {
+                fatorial = fatorial * i;
+            }
+            console.log(`O fatorial de ${valor} é igual a: ${fatorial}`);
+            return fatorial;
+        }
+        toFatorial();
+    </script>
+</body>
+</html>

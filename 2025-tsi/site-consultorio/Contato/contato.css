@@ -1,0 +1,215 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* VARIÁVEIS */
+:root {
+    --verde-escuro: #426956;
+    --verde-medio: #345244;
+    --verde-claro: #81c784;
+    --verde-pastel: #c8e6c9;
+    --verde-fundo: #e8f5e9;
+    --branco: #ffffff;
+    --cinza-texto: #555;
+    --sombra: 0 4px 6px rgba(62, 43, 43, 0.1);
+    --borda-arredondada: 8px;
+}
+
+/* BODY */
+body {
+    font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: var(--cinza-texto);
+    background-color: var(--verde-fundo);
+    padding-top: 104px;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: var(--branco);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 70px;
+    z-index: 1000;
+    border-bottom: 2px solid var(--sombra);
+    box-shadow: var(--sombra);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--verde-escuro);
+    font-family: 'Georgia', serif;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: var(--verde-escuro);
+    font-size: 18px;
+    padding: 8px 14px;
+    border-radius: var(--borda-arredondada);
+    transition: all 0.3s ease;
+}
+
+.menu li a:hover {
+    background-color: var(--verde-pastel);
+}
+
+.menu li a.active {
+    position: relative;
+}
+
+.menu li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--verde-escuro);
+}
+
+/* CONTEÚDO PRINCIPAL */
+.container-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.conteudo-centralizado {
+    background-color: var(--branco);
+    padding: 40px;
+    border-radius: var(--borda-arredondada);
+    box-shadow: var(--sombra);
+    width: 100%;
+    max-width: 700px;
+}
+
+.texto-principal h1 {
+    color: var(--verde-escuro);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.texto-principal p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* FORMULÁRIO */
+form label {
+    font-weight: 600;
+    color: var(--verde-medio);
+}
+
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: var(--borda-arredondada);
+    background-color: var(--verde-fundo);
+    font-size: 1rem;
+}
+
+form input[type="radio"] {
+    margin-right: 6px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+/* BOTÕES FORMULÁRIO*/
+form input[type="submit"],
+form input[type="reset"] {
+    background-color: var(--verde-escuro);
+    justify-content: center;
+    color: var(--branco);
+    border: none;
+    padding: 15px 24px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.botoes-formulario {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 5px; 
+    margin-bottom: 5px; 
+}
+
+form input[type="submit"]:hover,
+form input[type="reset"]:hover {
+    background-color: var(--verde-medio);
+}
+
+/* REDES SOCIAIS */
+.redes-sociais {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.redes-sociais ul {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    padding: 0;
+    list-style: none;
+    margin-top: 10px;
+}
+
+.redes-sociais ul li a {
+    display: inline-block;
+}
+
+.redes-sociais h2 {
+    margin-bottom: 10px;
+}
+
+
+/* BOTÃO VOLTAR PARA HOME */
+.botao-voltar-container {
+    text-align: center;
+    margin-top: 40px; 
+}
+
+.botao-voltar {
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.botao-voltar:hover {
+    background-color: var(--verde-medio);
+}

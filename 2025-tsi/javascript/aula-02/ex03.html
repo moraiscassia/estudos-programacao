@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercício 03</title>
+</head>
+<body>
+    <script>
+        //3)Imprimir todas as tabuadas do número 1 ao 10, faça uma função toTabuada(), mostre no console.log.
+        function toTabuada() {
+            for(var i=1; i<=10; i++) {
+                console.log(`\nTabuada do ${i}:`);
+                for (var j=1; j<=10; j++) {
+                    var resultado = i * j;
+                    console.log(`${i} x ${j} = ${resultado}`);
+                }
+            }
+            return resultado;
+        }
+        toTabuada();
+    </script>
+</body>
+</html>

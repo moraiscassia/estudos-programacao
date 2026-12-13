@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Uma homenagem ao cachorro caramelo brasileiro.">
+  <meta name="keywords" content="cachorro, caramelo, vira-lata, Brasil, HTML, CSS">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cachorro Caramelo</title>
+  
+  <link rel="stylesheet" href="exercicio.css">
+</head>
+<body>
+
+  <h1>Cachorro Caramelo</h1>
+  <h1>O Vira-lata Mais Querido do Brasil</h1>
+
+  <h2>Origem e Popularidade</h2>
+  <p>O cachorro caramelo é conhecido em todo o Brasil por sua aparência simpática, sua lealdade e presença marcante nas ruas e casas do país. Ele se tornou um símbolo cultural e afetivo dos brasileiros.</p>
+
+  <h2>Características Comuns</h2>
+  <p>Geralmente, o cachorro caramelo é de porte médio, pelo curto e, claro, caramelo. Apesar de não pertencer a uma raça específica, seu jeitinho encantador conquistou o coração de muita gente.</p>
+
+  <img src="caramelo.jpg" alt="Um cachorro caramelo simpático" title="Cachorro Caramelo Brasileiro">
+
+
+  <div class="payment-method-title field choice">
+        <input type="radio" name="payment[method]" class="radio no-display" data-bind="attr: {id: getCode()},
+               value: getCode(),
+               checked: isChecked,
+               click: selectPaymentMethod,
+               visible: isRadioButtonVisible()" id="henryscheinbrazil_billet" value="henryscheinbrazil_billet" data-gtm-form-interact-field-id="8">
+        <label data-bind="attr: {'for': getCode()}" class="label" for="henryscheinbrazil_billet">
+            <span class="icon-ic_barcode"></span>
+            <span class="title" data-bind="text: getTitle()">Boleto Parcelado</span>
+            <span class="discount" data-bind="text: getText()">Consulte condições</span>
+            <!-- ko wjHtml: getPaymentLabel() --><!-- /ko -->
+        </label>
+  </div>
+
+  <div class="payment-method-title field choice">
+        <input type="radio" name="payment[method]" class="radio no-display" data-bind="attr: {id: getCode()},
+               value: getCode(),
+               checked: isChecked,
+               click: selectPaymentMethod,
+               visible: isRadioButtonVisible()" id="henryscheinbrazil_billet" value="henryscheinbrazil_billet" data-gtm-form-interact-field-id="8">
+        <label data-bind="attr: {'for': getCode()}" class="label" for="henryscheinbrazil_billet">
+            <span class="icon-ic_barcode"></span>
+            <span class="title" scala-title="Boleto Parcelado Crédito" data-bind="text: getTitle()">Boleto Parcelado</span>_
+            <span class="discount" data-bind="text: getText()">Consulte condições</span>
+            <!-- ko wjHtml: getPaymentLabel() --><!-- /ko -->
+        </label>
+  </div>
+
+
+
+
+</body>
+</html>

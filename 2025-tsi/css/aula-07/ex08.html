@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício 08 - Lista 07</title>
+  <style>
+    table {
+      width: 80%;
+      border-collapse: collapse;
+      font-family: Arial, sans-serif;
+      margin: 20px auto;
+    }
+
+    th {
+      background-color: #333;
+      color: white;
+      padding: 10px;
+      text-align: left;
+    }
+
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    td:nth-child(2),
+    td:nth-child(3),
+    td:nth-child(4),
+    th:nth-child(2),
+    th:nth-child(3),
+    th:nth-child(4) {
+      text-align: right;
+    }
+
+    .total {
+      background-color: orange;
+      font-weight: bold;
+      color: white;
+    }
+
+    .total td {
+      border: none;
+    }
+
+    .total-label {
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <tr>
+      <th>Produto</th>
+      <th>Valor Un.</th>
+      <th>Quantidade</th>
+      <th>Subtotal</th>
+    </tr>
+
+    <tr>
+      <td>Produto X</td>
+      <td>R$10,00</td>
+      <td>2</td>
+      <td>R$20,00</td>
+    </tr>
+    <tr>
+      <td>Produto Y</td>
+      <td>R$20,00</td>
+      <td>4</td>
+      <td>R$80,00</td>
+    </tr>
+    <tr class="total">
+      <td class="total-label" colspan="3">Total</td>
+      <td>R$100,00</td>
+    </tr>
+  </table>
+
+</body>
+</html

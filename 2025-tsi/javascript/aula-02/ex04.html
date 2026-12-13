@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 04</title>
+</head>
+<body>
+    <form onsubmit="return validateForm()">
+        <p> 
+            Nome:
+            <input type="text" id="nome" name="nome">
+        </p>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        //4)Crie a função validateForm(), digite um nome, caso o campo estiver vazio ao enviar (Submit) emitir alert().
+        function validateForm() {
+            var nome = document.getElementById("nome").value.trim();
+            if (nome === "") {
+                alert("Por favor, preencha o campo de nome.");
+                return false; 
+            }
+            return true; 
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 05</title>
+</head>
+<body>
+    <h1>JavaScript Fahrenheit para Celsius</h1>
+    <p>Função para converter Fahrenheit para Celsius</p>
+    <p id="resultado"></p>
+    <script>
+        //5) Crie a função toCelsius(), digite a temperatura em Fahrenheit e converta para Celsius. Fórmula: C =  (5/9) * (f-32);
+        function toCelsius() {
+            var fahrenheit = Number(prompt("Digite a temperatura em Fahrenheit"));
+            var celsius = (5/9) * (fahrenheit-32);
+            document.getElementById("resultado").innerText ="A temperatura em Celsius é " + celsius.toFixed(0) + "°C";;
+        }
+        toCelsius();
+    </script>
+</body>
+</html>
