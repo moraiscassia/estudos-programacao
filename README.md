@@ -12,10 +12,12 @@ As datas indicam quando estudei cada assunto. Os commits registram a recuperaç�
 | 2021 · IFSul | [Maior nota](2021-ifsul/logica/ex28.alg) | Um laço lê as notas e outro pede uma nova entrada quando o valor está fora de 0 a 10. |
 | 2021 · IFSul | [Média de 1 a 100 em C](2021-ifsul/linguagem-c/lista-02/ex09.c) | A soma cresce a cada passagem do laço. No final, a média é 50,50. |
 | 2023 · HTML e CSS | [Blog do Internacional](https://moraiscassia.github.io/site-internacional/) | Cinco páginas conectadas por um menu comum. |
+| 2023 · Programação web | [Do formulário ao PHP](2023-programacao-web) | Três exercícios sobre entrada de dados, validação no navegador e processamento no servidor. |
 | 2024 · JavaScript | [Somador no navegador](2024-javascript/aula10/ex007.html) | Os valores dos campos chegam como texto. A conversão com `Number` permite somá-los. |
 | 2024 e 2025 · Python | [Entrada de texto](2024-2025-python/ex003.py) | O programa usa o nome digitado para montar uma saudação. |
 | 2025 · TSI | [Média de um vetor](2025-tsi/javascript/aula-03/ex005.html) | A divisão usa o tamanho do vetor. O resultado aparece no console do navegador. |
 | 2025 · TSI | [Site de consultório](2025-tsi/site-consultorio/Index/index.html) e [VivaBem](https://moraiscassia.github.io/vivabem/) | Da navegação entre páginas à validação de formulários com JavaScript. |
+| 2025 · Banco de dados | [Modelo conceitual e normalização](2025-tsi/banco-de-dados) | Da representação de pedidos no brModelo à separação de dados em tabelas. |
 
 ## Como executar
 
