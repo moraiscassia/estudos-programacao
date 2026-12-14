@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
   <title>Contato - Site do IFSUL</title>
   <link href="css/layout.css" rel="stylesheet">
 </head>
@@ -27,7 +28,7 @@
   <main id="conteudo" class="grupo">
     <section id="conteudo-principal">
       <h1>Fale Conosco</h1>
-      <form action="#" method="post">
+      <form onsubmit="alert('Demonstração local. Nenhum dado foi enviado.'); return false;">
         <p>
           <label for="nome">Nome:</label><br>
           <input type="text" id="nome" name="nome" required style="width: 100%;">

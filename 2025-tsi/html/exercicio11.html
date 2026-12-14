@@ -2,11 +2,12 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exercício 11</title>
 </head>
 <body>
-    <form action="dados.php" method="post">
+    <form onsubmit="alert('Demonstração local. Nenhum dado foi enviado.'); return false;">
         <p>Dados pessoais</p>
         <p>
             <label for="nome">Nome:</label>

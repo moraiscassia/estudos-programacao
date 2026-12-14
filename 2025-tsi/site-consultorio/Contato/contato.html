@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Consultório de Psicologia da Dra. Juliana Andrade - Especializada em terapia cognitivo-comportamental para ansiedade, depressão e relacionamentos">
     <meta name="author" content="Cássia Morais">
@@ -29,7 +30,7 @@
                 <h1>Envie sua opinião</h1>
                 <p>Queremos saber o que você achou do site! Preencha o formulário abaixo:</p>
                 
-                <form action="#" method="get">
+                <form onsubmit="alert('Demonstração local. Nenhum dado foi enviado.'); return false;">
                     <!-- Campo de texto -->
                     <label for="nome">Nome completo:</label><br>
                     <input type="text" name="nome"><br>
